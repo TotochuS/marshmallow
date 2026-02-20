@@ -62,7 +62,7 @@ img {
 }
 
 .content {
-    max-width: 700px;
+    max-width: 1000px;
     width: 100%;
     padding: .5rem;
 }
@@ -88,9 +88,11 @@ img {
 textarea {
     border: 1px solid black;
     padding: 1rem;
-    max-width: 700px;
-    height: 300px;
-    width: 100%;
+    width: 100%; /* Utilise toute la largeur du parent */
+    max-width: 100%; /* Supprime ou augmente la limite de 700px si nécessaire */
+    min-height: 300px; /* Garde une hauteur initiale confortable */
+    box-sizing: border-box; /* Important pour que le padding ne dépasse pas */
+    display: block;
 }
 textarea::placeholder {
     color: lightgrey;
