@@ -220,7 +220,7 @@ export default function Home({ lastUpload, serverPassword }) {
           }
         </a>
         <br />
-        <div className="container">
+        <div className="content">
           <div className="text-container">Drag and drop files or text here</div>
           <form id="upload-form" onSubmit={handleSubmit}>
             <label htmlFor="files" className="btn">Select File</label>
